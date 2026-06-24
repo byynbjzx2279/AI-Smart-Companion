@@ -1,0 +1,33 @@
+﻿# 运行时生成的数据目录（会话记录）
+session/
+
+# 大型媒体文件（如需版本管理请使用 Git LFS）
+resources/*.mp3
+resources/*.mp4
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE 配置
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 环境变量文件
+.env
+.venv/
+venv/
+env/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# Streamlit 缓存
+.streamlit/
